@@ -6,6 +6,8 @@ RUN mvn -pl services/auth-service -am package -DskipTests
 
 FROM eclipse-temurin:21-jre-alpine
 WORKDIR /app
+RUN addgroup -S firstclub && adduser -S firstclub -G firstclub
 COPY --from=build /workspace/services/auth-service/target/*.jar app.jar
+USER firstclub
 EXPOSE 8081
 ENTRYPOINT ["java", "-jar", "app.jar"]
