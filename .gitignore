@@ -1,0 +1,38 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Environment
+.env
+.env.*
+!.env.example
+!configs/env/*.env.example
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+.mvn/wrapper/maven-wrapper.jar
+
+# Node / React
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+
+# Logs
+*.log
+logs/
+
+# Docker and local data
+.docker/
+postgres-data/
+redis-data/
+kafka-data/
+grafana-data/
+prometheus-data/
